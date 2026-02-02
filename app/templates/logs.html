@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="refresh" content="5">
+    <title>Logs</title>
+    <style>
+        body {
+            font-family:Arial;
+            background:#0f172a;
+            color:white;
+            text-align:center;
+        }
+
+        table {
+            margin:auto;
+            border-collapse:collapse;
+            width:70%;
+            background:#1e293b;
+        }
+
+        th, td {
+            padding:12px;
+            border-bottom:1px solid #334155;
+        }
+
+        th { background:#334155; }
+
+        .btn {
+            padding:10px 20px;
+            background:#3b82f6;
+            color:white;
+            text-decoration:none;
+            border-radius:8px;
+        }
+    </style>
+</head>
+
+<body>
+<h1>📊 Detection Logs</h1>
+
+<a class="btn" href="/">⬅ Back</a>
+<a class="btn" href="/export">⬇ Export CSV</a>
+
+<table>
+<tr>
+<th>Status</th>
+<th>Confidence</th>
+<th>Timestamp</th>
+</tr>
+
+{% for log in logs %}
+<tr>
+<td>{{ log[0] }}</td>
+<td>{{ "%.2f"|format(log[1]) }}%</td>
+<td>{{ log[2] }}</td>
+</tr>
+{% endfor %}
+</table>
+
+</body>
+</html>
+
+<script>
+setInterval(() => {
+    location.reload();
+}, 5000);
+</script>
