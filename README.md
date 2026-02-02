@@ -8,14 +8,9 @@ AI-powered smart access control system that detects whether a person is wearing 
 
 Built using Computer Vision and Deep Learning for safety and monitoring applications.
 
-
-
 ---
 
-
-
 \## 🚀 Features
-
 
 
 \- Real-time face \& mask detection  
@@ -104,7 +99,7 @@ smart\_access\_system/
 
 \### 1️⃣ Clone Repository
 
-git clone https://github.com/your-username/SmartAccessControl\_GitHub.git
+git clone https://(https://github.com/vkiller28/SmartMaskMonitor)\_GitHub.git
 
 
 
@@ -219,12 +214,6 @@ Trained model files are \*\*not uploaded\*\* due to GitHub size limitations.
 1️⃣ Download dataset  
 
 2️⃣ Run training script:python scripts/train\_mask\_detection.py
-
-
-
-
-
-
 
 3️⃣ Model will be saved locally and used automatically by the app
 
